@@ -1,0 +1,44 @@
+{
+  "resolutions": [
+    {
+      "Ns": 37,
+      "dx": 1.25,
+      "margin_utility": 0.007976100401893881,
+      "margin_std": 0.0012150403691106033,
+      "n_offsets": 4,
+      "all_positive": true
+    },
+    {
+      "Ns": 49,
+      "dx": 0.9375,
+      "margin_utility": -0.0001717871724232628,
+      "margin_std": 0.0015033311094210674,
+      "n_offsets": 4,
+      "all_positive": false
+    },
+    {
+      "Ns": 61,
+      "dx": 0.75,
+      "margin_utility": 0.0008324141282912484,
+      "margin_std": 0.0004801593115377633,
+      "n_offsets": 8,
+      "all_positive": true
+    },
+    {
+      "Ns": 73,
+      "dx": 0.625,
+      "margin_utility": 0.001980235616165572,
+      "margin_std": 0.00030763147197298283,
+      "n_offsets": 8,
+      "all_positive": true
+    }
+  ],
+  "candidate": {
+    "scaleL_c": 4.999688745463656,
+    "smoothS_c": 0.4206653942718187,
+    "ar_c": 1.4981159418602075
+  },
+  "reference_family": "lentz (stock)",
+  "domain": 45.0,
+  "seed": 20260711
+}

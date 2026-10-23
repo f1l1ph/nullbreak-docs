@@ -1,0 +1,56 @@
+{
+  "candidate": {
+    "R_a": 9.95231773599335,
+    "sig_a": 0.3010579845254359,
+    "w_a": 2.4737979873372553,
+    "asym_a": 0.29149675490990123
+  },
+  "candidate_family": "gen_alcubierre",
+  "domain": 30.0,
+  "v": 0.1,
+  "lentz_scale": 5.0,
+  "resolutions": [
+    {
+      "Ns": 25,
+      "dx": 1.25,
+      "candidate": {
+        "score": 121.59830123572709,
+        "nec_min": -6.799227132225597e+39,
+        "wec_min": -6.799227132225597e+39,
+        "neg_energy": -8.577922875588136e+41,
+        "total_energy": -8.577922875588136e+41
+      },
+      "lentz": {
+        "score": 126.685099188768,
+        "nec_min": -6.346295826882243e+41,
+        "wec_min": -6.346295826882243e+41,
+        "neg_energy": -1.2024265686653543e+43,
+        "total_energy": -1.9933763647836313e+42
+      },
+      "margin": 5.086797953040914,
+      "candidate_below": true
+    },
+    {
+      "Ns": 33,
+      "dx": 0.9375,
+      "candidate": {
+        "score": 121.57780714392885,
+        "nec_min": -6.805626022283751e+39,
+        "wec_min": -6.805626022283751e+39,
+        "neg_energy": -8.167158483711521e+41,
+        "total_energy": -8.167158483711521e+41
+      },
+      "lentz": {
+        "score": 126.38879332596483,
+        "nec_min": -4.809266789897422e+41,
+        "wec_min": -4.809266789897422e+41,
+        "neg_energy": -1.0583652849079715e+43,
+        "total_energy": -6.207421025852971e+41
+      },
+      "margin": 4.810986182035975,
+      "candidate_below": true
+    }
+  ],
+  "verdict_below_lentz": true,
+  "margin_widens_with_ns": false
+}

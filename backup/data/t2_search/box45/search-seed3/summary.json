@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "family": "lentz_smoothed_b45",
+    "objective": "utility",
+    "reference": {
+      "Ns": 37,
+      "domain": 45.0,
+      "v": 0.1
+    },
+    "bounds": {
+      "scaleL_c": [
+        2.5,
+        5.0
+      ],
+      "smoothS_c": [
+        0.0,
+        2.5
+      ],
+      "ar_c": [
+        0.6,
+        1.5
+      ]
+    },
+    "seed": 3,
+    "popsize": 4,
+    "sigma0": 0.25,
+    "max_evals": 150
+  },
+  "n_evals": 148,
+  "n_failed": 0,
+  "best": {
+    "n": 83,
+    "x": [
+      0.999400080847495,
+      0.0664494752059317,
+      0.9714090232908844
+    ],
+    "params": {
+      "scaleL_c": 4.998500202118738,
+      "smoothS_c": 0.16612368801482924,
+      "ar_c": 1.474268120961796
+    },
+    "score": 0.0215883581793011,
+    "violation_score": 126.36779192063554,
+    "transport_volume": 5853.515625,
+    "nec_min": -3.2806831086229553e+41,
+    "wec_min": -3.2806831086229553e+41,
+    "neg_energy": -2.1670221753427064e+43,
+    "total_energy": -8.42720105478592e+42,
+    "status": "ok",
+    "t_wall_s": 16.42
+  },
+  "baseline": null,
+  "below_baseline": null
+}

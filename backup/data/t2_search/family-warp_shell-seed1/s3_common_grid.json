@@ -1,0 +1,56 @@
+{
+  "candidate": {
+    "R1_b": 6.091468422582655,
+    "Rthick_b": 5.224586441908611,
+    "Mshell_b": 1.9819660091331231e+24,
+    "sigS_b": 0.648672193252599
+  },
+  "candidate_family": "warp_shell",
+  "domain": 30.0,
+  "v": 0.1,
+  "lentz_scale": 5.0,
+  "resolutions": [
+    {
+      "Ns": 25,
+      "dx": 1.25,
+      "candidate": {
+        "score": 123.4821621278077,
+        "nec_min": -4.521382077536428e+40,
+        "wec_min": -4.521382077536428e+40,
+        "neg_energy": -1.4846350551508193e+42,
+        "total_energy": -1.453882847244416e+42
+      },
+      "lentz": {
+        "score": 126.685099188768,
+        "nec_min": -6.346295826882243e+41,
+        "wec_min": -6.346295826882243e+41,
+        "neg_energy": -1.2024265686653543e+43,
+        "total_energy": -1.9933763647836313e+42
+      },
+      "margin": 3.202937060960309,
+      "candidate_below": true
+    },
+    {
+      "Ns": 33,
+      "dx": 0.9375,
+      "candidate": {
+        "score": 123.98666139326491,
+        "nec_min": -8.041359089012431e+40,
+        "wec_min": -8.041359089012431e+40,
+        "neg_energy": -1.499693403132745e+42,
+        "total_energy": -1.4741483686861232e+42
+      },
+      "lentz": {
+        "score": 126.38879332596483,
+        "nec_min": -4.809266789897422e+41,
+        "wec_min": -4.809266789897422e+41,
+        "neg_energy": -1.0583652849079715e+43,
+        "total_energy": -6.207421025852971e+41
+      },
+      "margin": 2.402131932699916,
+      "candidate_below": true
+    }
+  ],
+  "verdict_below_lentz": true,
+  "margin_widens_with_ns": false
+}

@@ -1,0 +1,75 @@
+{
+  "candidate": {
+    "Mshell_t": 1.0407241950451897e+27,
+    "R1_t": 6.952900418341262,
+    "Rthick_t": 5.385997249256122,
+    "smoothF_t": 700.8827933508572
+  },
+  "candidate_family": "warp_shell_tov",
+  "reference_family": "lentz_smoothed",
+  "reference_params": {
+    "scaleL_c": 5.0,
+    "smoothS_c": 0.424,
+    "ar_c": 1.77
+  },
+  "domain": 30.0,
+  "v": 0.1,
+  "lentz_scale": 5.0,
+  "resolutions": [
+    {
+      "Ns": 25,
+      "dx": 1.25,
+      "candidate": {
+        "score": 125.27585121643183,
+        "utility_score": 0.047301796329508185,
+        "transport_volume": 2648.4375,
+        "nec_min": -8.015668421578732e+40,
+        "wec_min": -8.015668421578732e+40,
+        "neg_energy": -2.93745842741675e+43,
+        "total_energy": null
+      },
+      "lentz": {
+        "score": 126.62248992398975,
+        "utility_score": 0.026194228218619293,
+        "transport_volume": 4833.984375,
+        "nec_min": -5.9900755067691184e+41,
+        "wec_min": -5.9900755067691184e+41,
+        "neg_energy": -1.1684908886310086e+43,
+        "total_energy": -4.3418411755091985e+42
+      },
+      "margin": 1.346638707557915,
+      "candidate_below": true,
+      "margin_utility": -0.021107568110888892,
+      "candidate_below_utility": false
+    },
+    {
+      "Ns": 33,
+      "dx": 0.9375,
+      "candidate": {
+        "score": 125.24078666312282,
+        "utility_score": 0.04951007476628313,
+        "transport_volume": 2529.60205078125,
+        "nec_min": -8.89823340469184e+40,
+        "wec_min": -8.89823340469184e+40,
+        "neg_energy": -2.1987663228228233e+43,
+        "total_energy": null
+      },
+      "lentz": {
+        "score": 126.38533140433086,
+        "utility_score": 0.03460071801102099,
+        "transport_volume": 3652.679443359375,
+        "nec_min": -5.221798799903487e+41,
+        "wec_min": -5.221798799903487e+41,
+        "neg_energy": -8.906173188909825e+42,
+        "total_energy": -2.60526218534805e+42
+      },
+      "margin": 1.144544741208037,
+      "candidate_below": true,
+      "margin_utility": -0.014909356755262136,
+      "candidate_below_utility": false
+    }
+  ],
+  "verdict_below_lentz": true,
+  "verdict_below_lentz_utility": false,
+  "margin_widens_with_ns": false
+}

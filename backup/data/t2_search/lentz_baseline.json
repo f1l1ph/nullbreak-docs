@@ -1,0 +1,16 @@
+{
+  "v": 0.1,
+  "reference": {
+    "family": "lentz",
+    "Ns": 25,
+    "domain": 30.0,
+    "scale": 5.0
+  },
+  "score": 126.685099188768,
+  "utility_score": 0.04118271160930109,
+  "transport_volume": 3076.171875,
+  "nec_min": -6.346295826882243e+41,
+  "wec_min": -6.346295826882243e+41,
+  "neg_energy": -1.2024265686653543e+43,
+  "total_energy": -1.9933763647836313e+42
+}

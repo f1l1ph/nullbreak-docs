@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "family": "natario",
+    "objective": "utility",
+    "reference": {
+      "Ns": 25,
+      "domain": 30.0,
+      "v": 0.1
+    },
+    "bounds": {
+      "R_n": [
+        3.0,
+        10.0
+      ],
+      "sig_n": [
+        0.3,
+        1.0
+      ]
+    },
+    "seed": 1,
+    "popsize": 4,
+    "sigma0": 0.25,
+    "max_evals": 40
+  },
+  "n_evals": 40,
+  "n_failed": 0,
+  "best": {
+    "n": 21,
+    "x": [
+      0.9972119374229624,
+      0.8717396532473545
+    ],
+    "params": {
+      "R_n": 9.980483561960737,
+      "sig_n": 0.910217757273148
+    },
+    "score": 0.0726539182008578,
+    "violation_score": 127.2862590354872,
+    "transport_volume": 1751.953125,
+    "nec_min": -6.665428622315465e+41,
+    "wec_min": -6.665428622315465e+41,
+    "neg_energy": -4.351138138271985e+43,
+    "total_energy": -4.3511377675740967e+43,
+    "status": "ok",
+    "t_wall_s": 6.46
+  },
+  "baseline": {
+    "v": 0.1,
+    "reference": {
+      "family": "lentz",
+      "Ns": 25,
+      "domain": 30.0,
+      "scale": 5.0
+    },
+    "score": 126.685099188768,
+    "utility_score": 0.04118271160930109,
+    "transport_volume": 3076.171875,
+    "nec_min": -6.346295826882243e+41,
+    "wec_min": -6.346295826882243e+41,
+    "neg_energy": -1.2024265686653543e+43,
+    "total_energy": -1.9933763647836313e+42
+  },
+  "below_baseline": false
+}

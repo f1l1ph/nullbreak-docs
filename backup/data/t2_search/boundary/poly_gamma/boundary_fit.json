@@ -1,0 +1,60 @@
+{
+  "source": "data/t2_search/boundary/poly_gamma/points.jsonl",
+  "family": "warp_shell_poly",
+  "lever": "Gamma_p",
+  "n_points_used": 8,
+  "lever_values": [
+    1.5,
+    1.828520481306713,
+    2.228991433705423,
+    2.71717099279172,
+    3.3122685410214365,
+    4.037700577897068,
+    4.922012136045827,
+    6.0
+  ],
+  "floor": [
+    2.6780228963997367e+40,
+    1.5383380408786671e+40,
+    1.4311871710843797e+40,
+    1.6597421123964613e+40,
+    2.0720619924139738e+40,
+    2.3699984234090173e+40,
+    2.741146312186292e+40,
+    2.9632818622491886e+40
+  ],
+  "fits": {
+    "exp_asymptote": {
+      "params": [
+        3.210623769171152e+43,
+        -3.2092674761627366e+43,
+        7.752127042708528e-05
+      ],
+      "rss": 1.3936857329449888e+80,
+      "aicc": 1471.6745419369238,
+      "max_resid": 9.485718463301046e+39,
+      "dof": 5,
+      "n": 8,
+      "asymptote": 3.210623769171152e+43,
+      "asymptote_ci95": [
+        -2.2322157459667772e+48,
+        2.2322799584421605e+48
+      ]
+    },
+    "power_to_zero": {
+      "params": [
+        4.017034344599605e+40,
+        -1.0
+      ],
+      "rss": 1.220058763920361e+81,
+      "aicc": 1483.430800124567,
+      "max_resid": 2.2937761381492543e+40,
+      "dof": 6,
+      "n": 8
+    }
+  },
+  "verdict": "INCONCLUSIVE",
+  "detail": "asymptote CI [-2.23e+48, 2.23e+48] is wider than ~1.5x the measured floor span (1.53e+40) \u2014 the exponential model cannot localize the asymptote on this data (the lever barely moves the floor). Not evidence of decay-to-zero; raw floor magnitudes are the primary result. (power-law-to-zero \u0394AICc=-11.76 vs exponential)",
+  "verify_required_points": [],
+  "all_zero": false
+}

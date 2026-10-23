@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "family": "warp_shell_tov",
+    "objective": "qi",
+    "reference": {
+      "Ns": 25,
+      "domain": 30.0,
+      "v": 0.1
+    },
+    "bounds": {
+      "Mshell_t": [
+        1e+25,
+        2e+27
+      ],
+      "R1_t": [
+        2.0,
+        7.0
+      ],
+      "Rthick_t": [
+        2.0,
+        6.0
+      ],
+      "smoothF_t": [
+        50.0,
+        1500.0
+      ]
+    },
+    "seed": 1,
+    "popsize": 4,
+    "sigma0": 0.25,
+    "max_evals": 40
+  },
+  "n_evals": 40,
+  "n_failed": 0,
+  "best": {
+    "n": 26,
+    "x": [
+      0.02057235901701424,
+      0.2789217992381026,
+      0.9948792255438121,
+      0.1948507964433498
+    ],
+    "params": {
+      "Mshell_t": 5.093899444385834e+25,
+      "R1_t": 3.394608996190513,
+      "Rthick_t": 5.979516902175249,
+      "smoothF_t": 332.5336548428572
+    },
+    "score": 68.27394721239801,
+    "violation_score": 123.94992187058006,
+    "transport_volume": 500,
+    "nec_min": -8.469399127553928e+40,
+    "wec_min": -8.469399127553928e+40,
+    "neg_energy": -1.2422719264267753e+42,
+    "total_energy": null,
+    "status": "ok",
+    "t_wall_s": 41.06
+  },
+  "baseline": null,
+  "below_baseline": null,
+  "note": "summary reconstructed from evals.jsonl after the qi-bkey crash"
+}

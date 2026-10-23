@@ -1,0 +1,60 @@
+{
+  "source": "data/t2_search/boundary/tov_mshell/points.jsonl",
+  "family": "warp_shell_tov",
+  "lever": "Mshell_t",
+  "n_points_used": 8,
+  "lever_values": [
+    1e+25,
+    2.131663116533844e+25,
+    4.543987642390781e+25,
+    9.686250859270007e+25,
+    2.0647823694199963e+26,
+    4.401420420561964e+26,
+    9.382345570870821e+26,
+    2e+27
+  ],
+  "floor": [
+    7.950698766258198e+40,
+    7.918163090849184e+40,
+    7.84945518067061e+40,
+    7.701193240179046e+40,
+    7.397044230904287e+40,
+    7.030710942315694e+40,
+    5.79839302357886e+40,
+    4.191240994320834e+40
+  ],
+  "fits": {
+    "exp_asymptote": {
+      "params": [
+        3.171176396974919e+39,
+        7.654265580556534e+40,
+        3.420272488850507e-28
+      ],
+      "rss": 2.5196229854088842e+78,
+      "aicc": 1439.5704399457743,
+      "max_resid": 1.2906623539500512e+39,
+      "dof": 5,
+      "n": 8,
+      "asymptote": 3.171176396974919e+39,
+      "asymptote_ci95": [
+        -2.939113817972788e+40,
+        3.573349097367772e+40
+      ]
+    },
+    "power_to_zero": {
+      "params": [
+        7.950698766258198e+65,
+        -1.0
+      ],
+      "rss": 2.4806061990317543e+82,
+      "aicc": 1507.528312393863,
+      "max_resid": 7.01198191712196e+40,
+      "dof": 6,
+      "n": 8
+    }
+  },
+  "verdict": "INCONCLUSIVE",
+  "detail": "asymptote CI [-2.94e+40, 3.57e+40] is wider than ~1.5x the measured floor span (3.76e+40) \u2014 the exponential model cannot localize the asymptote on this data (the lever barely moves the floor). Not evidence of decay-to-zero; raw floor magnitudes are the primary result. (power-law-to-zero \u0394AICc=-67.96 vs exponential)",
+  "verify_required_points": [],
+  "all_zero": false
+}

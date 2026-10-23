@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "family": "warp_shell_tov",
+    "objective": "utility",
+    "reference": {
+      "Ns": 25,
+      "domain": 30.0,
+      "v": 0.1
+    },
+    "bounds": {
+      "Mshell_t": [
+        1e+25,
+        2e+27
+      ],
+      "R1_t": [
+        2.0,
+        7.0
+      ],
+      "Rthick_t": [
+        2.0,
+        6.0
+      ],
+      "smoothF_t": [
+        50.0,
+        1500.0
+      ]
+    },
+    "seed": 1,
+    "popsize": 4,
+    "sigma0": 0.25,
+    "max_evals": 40
+  },
+  "n_evals": 40,
+  "n_failed": 0,
+  "best": {
+    "n": 37,
+    "x": [
+      0.45980976896961123,
+      0.9936612922912346,
+      0.6541810825284001,
+      0.03078836959042846
+    ],
+    "params": {
+      "Mshell_t": 9.250214402495263e+26,
+      "R1_t": 6.968306461456173,
+      "Rthick_t": 4.6167243301136,
+      "smoothF_t": 94.64313590612127
+    },
+    "score": 0.05205011777033785,
+    "violation_score": 125.65223742995622,
+    "transport_volume": 2414.0625,
+    "nec_min": -1.1429242477537756e+41,
+    "wec_min": -1.1429242477537756e+41,
+    "neg_energy": -3.437182062957993e+43,
+    "total_energy": null,
+    "status": "ok",
+    "t_wall_s": 43.95
+  },
+  "baseline": {
+    "v": 0.1,
+    "reference": {
+      "family": "lentz",
+      "Ns": 25,
+      "domain": 30.0,
+      "scale": 5.0
+    },
+    "score": 126.685099188768,
+    "utility_score": 0.04118271160930109,
+    "transport_volume": 3076.171875,
+    "nec_min": -6.346295826882243e+41,
+    "wec_min": -6.346295826882243e+41,
+    "neg_energy": -1.2024265686653543e+43,
+    "total_energy": -1.9933763647836313e+42
+  },
+  "below_baseline": false
+}

@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "family": "gen_alcubierre",
+    "objective": "qi",
+    "reference": {
+      "Ns": 25,
+      "domain": 30.0,
+      "v": 0.1
+    },
+    "bounds": {
+      "R_a": [
+        3.0,
+        10.0
+      ],
+      "sig_a": [
+        0.3,
+        1.0
+      ],
+      "w_a": [
+        0.0,
+        4.0
+      ],
+      "asym_a": [
+        -3.0,
+        3.0
+      ]
+    },
+    "seed": 1,
+    "popsize": 4,
+    "sigma0": 0.25,
+    "max_evals": 40
+  },
+  "n_evals": 40,
+  "n_failed": 0,
+  "best": {
+    "n": 11,
+    "x": [
+      0.7831168472932877,
+      0.6540210010221231,
+      0.681569989602292,
+      0.4047855139157047
+    ],
+    "params": {
+      "R_a": 8.481817931053014,
+      "sig_a": 0.7578147007154861,
+      "w_a": 2.726279958409168,
+      "asym_a": -0.5712869165057715
+    },
+    "score": 70.67290883043607,
+    "violation_score": 122.93509577650266,
+    "transport_volume": 339.84375,
+    "nec_min": -2.891150184996172e+40,
+    "wec_min": -2.891150184996172e+40,
+    "neg_energy": -1.0302781082693747e+42,
+    "total_energy": -1.0302781082693747e+42,
+    "status": "ok",
+    "t_wall_s": 5.87
+  },
+  "baseline": null,
+  "below_baseline": null,
+  "note": "summary reconstructed from evals.jsonl after the qi-bkey crash"
+}

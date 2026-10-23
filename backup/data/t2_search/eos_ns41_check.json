@@ -1,0 +1,110 @@
+[
+  {
+    "label": "poly_g1.7",
+    "family": "warp_shell_poly",
+    "Ns": 21,
+    "gridScale": 1.5,
+    "params": {
+      "Mshell_p": 3.231980821958858e+27,
+      "R1_p": 6.0,
+      "Rthick_p": 5.0,
+      "Gamma_p": 1.7
+    },
+    "nec_min": -4.0052808468029326e+40,
+    "wec_min": -4.0052808468029326e+40,
+    "t00_min": -6.81852684380287e+40,
+    "neg_energy": -1.1478881559371962e+44,
+    "transport_volume": 1633.5,
+    "wall_s": 80.9
+  },
+  {
+    "label": "const",
+    "family": "warp_shell_tov",
+    "Ns": 21,
+    "gridScale": 1.5,
+    "params": {
+      "Mshell_t": 3.231980821958858e+27,
+      "R1_t": 6.0,
+      "Rthick_t": 5.0,
+      "smoothF_t": 500.0
+    },
+    "nec_min": -6.484888101564841e+40,
+    "wec_min": -6.484888101564841e+40,
+    "t00_min": -1.2226661544062178e+41,
+    "neg_energy": -2.012286514666031e+44,
+    "transport_volume": 1633.5,
+    "wall_s": 25.8
+  },
+  {
+    "label": "poly_g1.7",
+    "family": "warp_shell_poly",
+    "Ns": 25,
+    "gridScale": 1.25,
+    "params": {
+      "Mshell_p": 3.231980821958858e+27,
+      "R1_p": 6.0,
+      "Rthick_p": 5.0,
+      "Gamma_p": 1.7
+    },
+    "nec_min": -4.0096665548282254e+40,
+    "wec_min": -4.0096665548282254e+40,
+    "t00_min": -1.2936609720697772e+41,
+    "neg_energy": -1.0168403874989264e+44,
+    "transport_volume": 1746.09375,
+    "wall_s": 100.1
+  },
+  {
+    "label": "const",
+    "family": "warp_shell_tov",
+    "Ns": 25,
+    "gridScale": 1.25,
+    "params": {
+      "Mshell_t": 3.231980821958858e+27,
+      "R1_t": 6.0,
+      "Rthick_t": 5.0,
+      "smoothF_t": 500.0
+    },
+    "nec_min": -6.909460806639294e+40,
+    "wec_min": -6.909460806639294e+40,
+    "t00_min": -1.9080727996064173e+41,
+    "neg_energy": -2.424120480130418e+44,
+    "transport_volume": 1746.09375,
+    "wall_s": 42.1
+  },
+  {
+    "label": "poly_g1.7",
+    "family": "warp_shell_poly",
+    "Ns": 41,
+    "gridScale": 0.75,
+    "params": {
+      "Mshell_p": 3.231980821958858e+27,
+      "R1_p": 6.0,
+      "Rthick_p": 5.0,
+      "Gamma_p": 1.7
+    },
+    "nec_min": -4.733726975909737e+40,
+    "wec_min": -4.733726975909737e+40,
+    "t00_min": -1.7246421506157522e+41,
+    "neg_energy": -6.082013406092291e+43,
+    "transport_volume": 1715.34375,
+    "wall_s": 348.6
+  },
+  {
+    "label": "const",
+    "family": "warp_shell_tov",
+    "Ns": 41,
+    "gridScale": 0.75,
+    "params": {
+      "Mshell_t": 3.231980821958858e+27,
+      "R1_t": 6.0,
+      "Rthick_t": 5.0,
+      "smoothF_t": 500.0
+    },
+    "nec_min": -7.676692619108411e+40,
+    "wec_min": -7.676692619108411e+40,
+    "t00_min": -2.1695966292117584e+41,
+    "neg_energy": -1.7169194508452756e+44,
+    "transport_volume": 1715.34375,
+    "wall_s": 171.7
+  }
+]

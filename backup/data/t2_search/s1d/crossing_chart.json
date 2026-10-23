@@ -1,0 +1,80 @@
+{
+  "rows": [
+    {
+      "label": "certified Casimir floor (0.7 nm)",
+      "value": 14560000.0,
+      "kind": "supply"
+    },
+    {
+      "label": "buildable today (5 nm)",
+      "value": 36150.0,
+      "kind": "supply"
+    },
+    {
+      "label": "dark energy (cosmological)",
+      "value": 1.8e-09,
+      "kind": "supply"
+    },
+    {
+      "label": "SHIP target (700 kg/m3)",
+      "value": 6.291e+19,
+      "kind": "target"
+    },
+    {
+      "label": "lentz_smoothed champion",
+      "value": 2.2105e+40,
+      "kind": "demand"
+    },
+    {
+      "label": "gen_alcubierre best",
+      "value": 2.201e+39,
+      "kind": "demand"
+    },
+    {
+      "label": "warp_shell_tov best",
+      "value": 1.4628e+39,
+      "kind": "demand"
+    },
+    {
+      "label": "warp_shell_poly eos-floor",
+      "value": 6.03e+38,
+      "kind": "demand"
+    },
+    {
+      "label": "S1-A TOV best floor",
+      "value": 4.19e+40,
+      "kind": "s1a"
+    },
+    {
+      "label": "S1-A POLY best floor",
+      "value": 1.43e+40,
+      "kind": "s1a"
+    },
+    {
+      "label": "QI ceiling @ tau=1e-08s",
+      "value": -3.7179999999999994e-30,
+      "kind": "qi"
+    },
+    {
+      "label": "QI ceiling @ tau=1e-06s",
+      "value": -3.718000000000001e-38,
+      "kind": "qi"
+    },
+    {
+      "label": "QI ceiling @ tau=1e-04s",
+      "value": -3.717999999999999e-46,
+      "kind": "qi"
+    }
+  ],
+  "orders": {
+    "ship_above_cert_floor": 12.635558310207989,
+    "ship_above_buildable": 15.240611383554457,
+    "dark_energy_below_ship": 28.5434471800817,
+    "worst_demand_above_cert": 33.18132914426487,
+    "best_demand_above_cert": 31.617155937163133,
+    "s1a_best_floor_orders_above_zero": 40.15533603746506,
+    "qi_ceiling_at_1us_orders_below_ship": 57.22841029974913
+  },
+  "unit": "J/m^3",
+  "note": "log10 magnitudes; demand/floor values are the most-violating NEC density the metric requires at its own wall-crossing time"
+}

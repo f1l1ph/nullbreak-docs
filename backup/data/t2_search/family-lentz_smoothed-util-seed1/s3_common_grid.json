@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "scaleL_c": 4.999930724701832,
+    "smoothS_c": 0.3812752991847093,
+    "ar_c": 1.7998815998262256
+  },
+  "candidate_family": "lentz_smoothed",
+  "domain": 30.0,
+  "v": 0.1,
+  "lentz_scale": 5.0,
+  "resolutions": [
+    {
+      "Ns": 25,
+      "dx": 1.25,
+      "candidate": {
+        "score": 126.09945067904005,
+        "utility_score": 0.02608602777683576,
+        "transport_volume": 4833.984375,
+        "nec_min": -3.20424816491054e+41,
+        "wec_min": -3.20424816491054e+41,
+        "neg_energy": -1.2246116608589416e+43,
+        "total_energy": -3.8244598054192266e+42
+      },
+      "lentz": {
+        "score": 126.685099188768,
+        "utility_score": 0.04118271160930109,
+        "transport_volume": 3076.171875,
+        "nec_min": -6.346295826882243e+41,
+        "wec_min": -6.346295826882243e+41,
+        "neg_energy": -1.2024265686653543e+43,
+        "total_energy": -1.9933763647836313e+42
+      },
+      "margin": 0.5856485097279602,
+      "candidate_below": true,
+      "margin_utility": 0.015096683832465332,
+      "candidate_below_utility": true
+    },
+    {
+      "Ns": 33,
+      "dx": 0.9375,
+      "candidate": {
+        "score": 126.6156188212131,
+        "utility_score": 0.024913175514804674,
+        "transport_volume": 5082.275390625,
+        "nec_min": -6.213022284077564e+41,
+        "wec_min": -6.213022284077564e+41,
+        "neg_energy": -1.0690868770140093e+43,
+        "total_energy": -3.886496197097243e+42
+      },
+      "lentz": {
+        "score": 126.38879332596483,
+        "utility_score": 0.03841452152104345,
+        "transport_volume": 3290.130615234375,
+        "nec_min": -4.809266789897422e+41,
+        "wec_min": -4.809266789897422e+41,
+        "neg_energy": -1.0583652849079715e+43,
+        "total_energy": -6.207421025852971e+41
+      },
+      "margin": -0.22682549524827778,
+      "candidate_below": false,
+      "margin_utility": 0.013501346006238778,
+      "candidate_below_utility": true
+    }
+  ],
+  "verdict_below_lentz": false,
+  "verdict_below_lentz_utility": true,
+  "margin_widens_with_ns": false
+}

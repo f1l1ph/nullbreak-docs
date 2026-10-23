@@ -1,0 +1,75 @@
+{
+  "resolutions": [
+    {
+      "Ns": 25,
+      "dx": 1.25,
+      "margin_utility": 0.017184684926629827,
+      "margin_std": 0.0026484913047468022,
+      "n_offsets": 4,
+      "all_positive": true
+    },
+    {
+      "Ns": 33,
+      "dx": 0.9375,
+      "margin_utility": 0.005864988360733065,
+      "margin_std": 0.0017217980315794134,
+      "n_offsets": 4,
+      "all_positive": true
+    },
+    {
+      "Ns": 41,
+      "dx": 0.75,
+      "margin_utility": 0.006976195494303212,
+      "margin_std": 0.0009562113099225186,
+      "n_offsets": 4,
+      "all_positive": true
+    },
+    {
+      "Ns": 49,
+      "dx": 0.625,
+      "margin_utility": 0.008979766200589583,
+      "margin_std": 0.0012353808568621378,
+      "n_offsets": 4,
+      "all_positive": true
+    },
+    {
+      "Ns": 57,
+      "dx": 0.5357142857142857,
+      "margin_utility": 0.010524700602003216,
+      "margin_std": 0.0012516318685661203,
+      "n_offsets": 4,
+      "all_positive": true
+    },
+    {
+      "Ns": 65,
+      "dx": 0.46875,
+      "margin_utility": 0.010603976139439806,
+      "margin_std": 0.00061602090651334,
+      "n_offsets": 4,
+      "all_positive": true
+    },
+    {
+      "Ns": 73,
+      "dx": 0.4166666666666667,
+      "margin_utility": 0.006738344671349039,
+      "margin_std": 0.00044671801675272597,
+      "n_offsets": 4,
+      "all_positive": true
+    },
+    {
+      "Ns": 81,
+      "dx": 0.375,
+      "margin_utility": 0.008464602000901125,
+      "margin_std": 0.0006042025649585436,
+      "n_offsets": 4,
+      "all_positive": true
+    }
+  ],
+  "candidate": {
+    "scaleL_c": 5.0,
+    "smoothS_c": 0.424,
+    "ar_c": 1.77
+  },
+  "reference_family": "lentz (stock)",
+  "seed": 20260710
+}

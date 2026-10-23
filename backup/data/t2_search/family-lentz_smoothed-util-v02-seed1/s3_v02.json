@@ -1,0 +1,72 @@
+{
+  "candidate": {
+    "scaleL_c": 4.999930724701832,
+    "smoothS_c": 0.3812752991847093,
+    "ar_c": 1.7998815998262256
+  },
+  "candidate_family": "lentz_smoothed",
+  "reference_family": "lentz (stock)",
+  "reference_params": {
+    "scale": 5.0
+  },
+  "domain": 30.0,
+  "v": 0.2,
+  "lentz_scale": 5.0,
+  "resolutions": [
+    {
+      "Ns": 25,
+      "dx": 1.25,
+      "candidate": {
+        "score": 127.25324817060624,
+        "utility_score": 0.026324712348828442,
+        "transport_volume": 4833.984375,
+        "nec_min": -6.0477648201864e+41,
+        "wec_min": -6.0477648201864e+41,
+        "neg_energy": -4.898446643435777e+43,
+        "total_energy": -1.529783922167685e+43
+      },
+      "lentz": {
+        "score": 127.63678815165805,
+        "utility_score": 0.04149208605311043,
+        "transport_volume": 3076.171875,
+        "nec_min": -9.491498824003704e+41,
+        "wec_min": -9.491498824003704e+41,
+        "neg_energy": -4.80970627466142e+43,
+        "total_energy": -7.973505459134585e+42
+      },
+      "margin": 0.3835399810518112,
+      "candidate_below": true,
+      "margin_utility": 0.015167373704281988,
+      "candidate_below_utility": true
+    },
+    {
+      "Ns": 33,
+      "dx": 0.9375,
+      "candidate": {
+        "score": 127.81940990092625,
+        "utility_score": 0.02515003617015871,
+        "transport_volume": 5082.275390625,
+        "nec_min": -1.2421340169294558e+42,
+        "wec_min": -1.2421340169294558e+42,
+        "neg_energy": -4.276347508056017e+43,
+        "total_energy": -1.5545984788388964e+43
+      },
+      "lentz": {
+        "score": 127.63403284842573,
+        "utility_score": 0.03879299875130751,
+        "transport_volume": 3290.130615234375,
+        "nec_min": -1.008483124721319e+42,
+        "wec_min": -1.008483124721319e+42,
+        "neg_energy": -4.233461139631888e+43,
+        "total_energy": -2.4829684103411945e+42
+      },
+      "margin": -0.18537705250051317,
+      "candidate_below": false,
+      "margin_utility": 0.0136429625811488,
+      "candidate_below_utility": true
+    }
+  ],
+  "verdict_below_lentz": false,
+  "verdict_below_lentz_utility": true,
+  "margin_widens_with_ns": false
+}

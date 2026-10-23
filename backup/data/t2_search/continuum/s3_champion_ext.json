@@ -1,0 +1,72 @@
+{
+  "candidate": {
+    "scaleL_c": 5.0,
+    "smoothS_c": 0.424,
+    "ar_c": 1.77
+  },
+  "candidate_family": "lentz_smoothed",
+  "reference_family": "lentz (stock)",
+  "reference_params": {
+    "scale": 5.0
+  },
+  "domain": 30.0,
+  "v": 0.1,
+  "lentz_scale": 5.0,
+  "resolutions": [
+    {
+      "Ns": 73,
+      "dx": 0.4166666666666667,
+      "candidate": {
+        "score": 125.8799256939535,
+        "utility_score": 0.03681718169455649,
+        "transport_volume": 3419.0538194444453,
+        "nec_min": -3.5971072914942806e+41,
+        "wec_min": -3.5971072914942806e+41,
+        "neg_energy": -5.861636871536561e+42,
+        "total_energy": -2.780761045751528e+41
+      },
+      "lentz": {
+        "score": 128.80876794530448,
+        "utility_score": 0.04271891198032505,
+        "transport_volume": 3015.2633101851857,
+        "nec_min": -5.720599043835618e+42,
+        "wec_min": -5.720599043835618e+42,
+        "neg_energy": -1.9673649368064733e+43,
+        "total_energy": -1.0404205433732173e+43
+      },
+      "margin": 2.9288422513509857,
+      "candidate_below": true,
+      "margin_utility": 0.0059017302857685555,
+      "candidate_below_utility": true
+    },
+    {
+      "Ns": 81,
+      "dx": 0.375,
+      "candidate": {
+        "score": 125.80319027226605,
+        "utility_score": 0.03354143802029644,
+        "transport_volume": 3750.6796875,
+        "nec_min": -3.205841172711821e+41,
+        "wec_min": -3.205841172711821e+41,
+        "neg_energy": -6.184523836816407e+42,
+        "total_energy": -4.743709246465455e+41
+      },
+      "lentz": {
+        "score": 127.97258443098168,
+        "utility_score": 0.04109704446882007,
+        "transport_volume": 3113.912109375,
+        "nec_min": -3.0057917436858904e+42,
+        "wec_min": -3.0057917436858904e+42,
+        "neg_energy": -1.0391222797277938e+43,
+        "total_energy": -6.0945588253830756e+41
+      },
+      "margin": 2.169394158715633,
+      "candidate_below": true,
+      "margin_utility": 0.007555606448523634,
+      "candidate_below_utility": true
+    }
+  ],
+  "verdict_below_lentz": true,
+  "verdict_below_lentz_utility": true,
+  "margin_widens_with_ns": false
+}

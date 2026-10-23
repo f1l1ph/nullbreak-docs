@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "family": "lentz_smoothed",
+    "objective": "utility",
+    "reference": {
+      "Ns": 25,
+      "domain": 30.0,
+      "v": 0.1
+    },
+    "bounds": {
+      "scaleL_c": [
+        2.5,
+        5.0
+      ],
+      "smoothS_c": [
+        0.0,
+        2.5
+      ],
+      "ar_c": [
+        0.6,
+        1.8
+      ]
+    },
+    "seed": 2,
+    "popsize": 4,
+    "sigma0": 0.25,
+    "max_evals": 40
+  },
+  "n_evals": 40,
+  "n_failed": 0,
+  "best": {
+    "n": 1,
+    "x": [
+      0.9100677021012471,
+      0.05163363099074014,
+      0.2895561439076578
+    ],
+    "params": {
+      "scaleL_c": 4.775169255253118,
+      "smoothS_c": 0.12908407747685036,
+      "ar_c": 0.9474673726891893
+    },
+    "score": 0.05256397492851665,
+    "violation_score": 125.76341657701738,
+    "transport_volume": 2392.578125,
+    "nec_min": -2.263636142460364e+41,
+    "wec_min": -2.263636142460364e+41,
+    "neg_energy": -1.1318876933715665e+43,
+    "total_energy": -1.7582467804710038e+42,
+    "status": "ok",
+    "t_wall_s": 5.54
+  },
+  "baseline": {
+    "v": 0.1,
+    "reference": {
+      "family": "lentz",
+      "Ns": 25,
+      "domain": 30.0,
+      "scale": 5.0
+    },
+    "score": 126.685099188768,
+    "utility_score": 0.04118271160930109,
+    "transport_volume": 3076.171875,
+    "nec_min": -6.346295826882243e+41,
+    "wec_min": -6.346295826882243e+41,
+    "neg_energy": -1.2024265686653543e+43,
+    "total_energy": -1.9933763647836313e+42
+  },
+  "below_baseline": false
+}

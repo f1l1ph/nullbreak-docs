@@ -1,0 +1,69 @@
+{
+  "candidate": {
+    "R_a": 9.456292103785064,
+    "sig_a": 0.9530898869143432,
+    "w_a": 0.21608451445073662,
+    "asym_a": -2.9667858115178065
+  },
+  "candidate_family": "gen_alcubierre",
+  "domain": 30.0,
+  "v": 0.1,
+  "lentz_scale": 5.0,
+  "resolutions": [
+    {
+      "Ns": 25,
+      "dx": 1.25,
+      "candidate": {
+        "score": 124.27081883851375,
+        "utility_score": 0.05337806983667705,
+        "transport_volume": 2328.125,
+        "nec_min": -8.128054222212868e+40,
+        "wec_min": -8.128054222212868e+40,
+        "neg_energy": -2.8238762073448063e+42,
+        "total_energy": -2.8238762073448063e+42
+      },
+      "lentz": {
+        "score": 126.685099188768,
+        "utility_score": 0.04118271160930109,
+        "transport_volume": 3076.171875,
+        "nec_min": -6.346295826882243e+41,
+        "wec_min": -6.346295826882243e+41,
+        "neg_energy": -1.2024265686653543e+43,
+        "total_energy": -1.9933763647836313e+42
+      },
+      "margin": 2.414280350254259,
+      "candidate_below": true,
+      "margin_utility": -0.012195358227375955,
+      "candidate_below_utility": false
+    },
+    {
+      "Ns": 33,
+      "dx": 0.9375,
+      "candidate": {
+        "score": 124.33123600862734,
+        "utility_score": 0.05326229153143116,
+        "transport_volume": 2334.320068359375,
+        "nec_min": -8.561921240574169e+40,
+        "wec_min": -8.561921240574169e+40,
+        "neg_energy": -2.924782338690101e+42,
+        "total_energy": -2.924782338690101e+42
+      },
+      "lentz": {
+        "score": 126.38879332596483,
+        "utility_score": 0.03841452152104345,
+        "transport_volume": 3290.130615234375,
+        "nec_min": -4.809266789897422e+41,
+        "wec_min": -4.809266789897422e+41,
+        "neg_energy": -1.0583652849079715e+43,
+        "total_energy": -6.207421025852971e+41
+      },
+      "margin": 2.0575573173374835,
+      "candidate_below": true,
+      "margin_utility": -0.014847770010387708,
+      "candidate_below_utility": false
+    }
+  ],
+  "verdict_below_lentz": true,
+  "verdict_below_lentz_utility": false,
+  "margin_widens_with_ns": false
+}

@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "document": "docs/t1-l2-design.md",
+    "frozen": "2026-07-24",
+    "generator": "scripts/t1_compute_l2_prereg.py",
+    "reference": "PEC parallel-plate: E/A = -pi^2 hbar c / (720 d^3)",
+    "eta_convention": "E_corr / E_flat(d), where E_flat is PEC at same d"
+  },
+  "blocks": {
+    "A": {
+      "description": "Aligned gratings, delta=0, sub-critical (h/d < 0.5)",
+      "fixed": {"material": "Au", "d_nm": 50, "f": 0.5, "lam_nm": 50, "delta_frac": 0.0},
+      "rows": [
+        {"id": "A1", "h_d": 0.1, "eta_pfa_z": 1.4766, "E_A_Jm2": -5.1192e-06, "min_gap_nm": 40},
+        {"id": "A2", "h_d": 0.2, "eta_pfa_z": 2.8148, "E_A_Jm2": -9.7590e-06, "min_gap_nm": 30},
+        {"id": "A3", "h_d": 0.3, "eta_pfa_z": 8.3125, "E_A_Jm2": -2.8819e-05, "min_gap_nm": 20},
+        {"id": "A4", "h_d": 0.4, "eta_pfa_z": 63.0,   "E_A_Jm2": -2.1842e-04, "min_gap_nm": 10}
+      ]
+    },
+    "B": {
+      "description": "Phase sweep, shallow (h/d=0.4), delta variation",
+      "fixed": {"material": "Au", "d_nm": 50, "f": 0.5, "lam_nm": 50, "h_d": 0.4},
+      "rows": [
+        {"id": "B1", "delta_frac": 0.0,   "eta_pfa_z": 63.0,    "E_A_Jm2": -2.1842e-04},
+        {"id": "B2", "delta_frac": 0.125, "eta_pfa_z": 48.4074, "E_A_Jm2": -1.6783e-04},
+        {"id": "B3", "delta_frac": 0.25,  "eta_pfa_z": 33.8148, "E_A_Jm2": -1.1724e-04},
+        {"id": "B4", "delta_frac": 0.375, "eta_pfa_z": 19.2222, "E_A_Jm2": -6.6643e-05},
+        {"id": "B5", "delta_frac": 0.5,   "eta_pfa_z": 4.6296,  "E_A_Jm2": -1.6051e-05}
+      ]
+    },
+    "C": {
+      "description": "Wang 2021 literature anchor (interpenetration regime)",
+      "reference_geometry": {
+        "source": "Wang et al. 2021, Nat. Commun. 12, 600",
+        "period_um": 2.0,
+        "tooth_width_nm": 908,
+        "duty": 0.454,
+        "tooth_height_um": 1.5,
+        "sidewall_gap_nm": 92,
+        "device_thickness_um": 2.58,
+        "material": "p-doped Si (Lorentz-Drude given in Wang Methods)",
+        "delta_frac": 0.5
+      },
+      "predictions": {
+        "sidewall_PEC_ceiling_Jm2": -5.5655e-07,
+        "footprint_energy_Jm2": -8.3482e-07,
+        "scuff_expected_deviation_from_PEC": "10-50% of PEC ceiling due to doped-Si conductivity",
+        "gate_GWANG_threshold": 0.15,
+        "gate_GWANG_note": "Full SCUFF force-vs-distance must match Wang Fig. 2 within 15%"
+      }
+    },
+    "D": {
+      "description": "Interpenetration sweep, offset delta=0.5, h/d > 1",
+      "fixed": {"material": "Au", "d_nm": 50, "f": 0.5, "lam_nm": 100, "delta_frac": 0.5},
+      "meta_metric": "Sidewall PEC ceiling is the reference, NOT z-projection PFA",
+      "rows": [
+        {"id": "D1", "h_d": 1.2, "g_lat_nm": 50, "E_sw_ceiling_Jm2": -3.4670e-06, "z_gap_nm": 10},
+        {"id": "D2", "h_d": 1.5, "g_lat_nm": 50, "E_sw_ceiling_Jm2": -3.4670e-06, "z_gap_nm": 25},
+        {"id": "D3", "h_d": 2.0, "g_lat_nm": 50, "E_sw_ceiling_Jm2": -3.4670e-06, "z_gap_nm": 50},
+        {"id": "D4", "h_d": 3.0, "g_lat_nm": 50, "E_sw_ceiling_Jm2": -3.4670e-06, "z_gap_nm": 100}
+      ]
+    }
+  },
+  "gates": {
+    "G1": {"description": "PFA band: eta_scuff in [eta_PFA/1.3, eta_PFA*1.3]", "applies_to": ["A", "B"]},
+    "G2": {"description": "All E_cell < 0", "applies_to": ["A", "B", "C", "D"]},
+    "G3": {"description": "Material coverage (Au for A,B,D; doped-Si for C)", "applies_to": ["A", "B", "C", "D"]},
+    "G8": {"description": "Mesh ladder on optimizer winners", "applies_to": ["C", "D"]},
+    "G9": {"description": "Mirror symmetry: eta[z(y)] = eta[z(-y)]", "applies_to": ["A", "B"]},
+    "G_WANG": {"description": "Wang anchor within 15% of published SCUFF", "applies_to": ["C"]},
+    "G_lat": {"description": "|E/A| within 1 order of magnitude of sidewall PEC ceiling", "applies_to": ["D"]},
+    "G_delta": {"description": "eta(δ) monotonic-decreasing with δ", "applies_to": ["B"]}
+  },
+  "decision_tree": {
+    "gate": "G_WANG pass?",
+    "if_no": "L2 stays design-only; fix solver/mesh",
+    "if_yes": {
+      "gate": "D-block complete?",
+      "if_no": "Finish D-block",
+      "if_yes": {
+        "gate": "max(|E/A|_D) >= 0.5 * E_sw?",
+        "if_no": "Interpen regime not confirmed in Au; try Si or smaller g_lat",
+        "if_yes": {
+          "gate": "max(|E/A|_D) > champion (-8.2e-5 J/m^2)?",
+          "if_no": "Regime real but weaker than gap-reach rows",
+          "if_yes": "LAUNCH L2 CMA-ES (params: h, f, λ, δ/λ)"
+        }
+      }
+    }
+  }
+}

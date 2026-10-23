@@ -1,0 +1,22 @@
+{
+  "check": "F-A4 domain-40",
+  "point": "Mshell_p=4.397e27 seed1 (best extension point)",
+  "params": {
+    "R1_p": 5.624860566598159,
+    "Rthick_p": 6.998717100034864,
+    "Gamma_p": 2.612654039597336,
+    "Mshell_p": 4.397e+27
+  },
+  "reference": {
+    "Ns": 33,
+    "domain": 40.0,
+    "v": 0.1
+  },
+  "gridScale": 1.25,
+  "baseline_floor_domain30_Ns25": 2.1834694882814997e+40,
+  "floor_domain40_Ns33": 2.1749623965075516e+40,
+  "rel_change": -0.0038961349446854365,
+  "pass_le_10pct": true,
+  "transport_volume": 1804.6875,
+  "t_wall_s": 101.5
+}

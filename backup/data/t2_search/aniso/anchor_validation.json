@@ -1,0 +1,14 @@
+{
+  "run": "aniso-anchor-validation-2026-07-11",
+  "description": "metricGet_AnisoWarpShell(lambda=0) vs metricGet_PolyWarpShell at the Task-W anchor. Single container run (image sha256:0269614035779e, rebuilt 2026-07-11 with the aniso shim). Machine-precision reduction requirement: expected 0.0.",
+  "anchor": {"M_kg": 2e27, "R1_m": 6.0, "R2_m": 11.0, "Gamma": 1.7, "Ns": 17, "domain_m": 30.0, "v": 0.1, "smoothFactor": 500, "Rbuff": 0.2, "sigma": 0.5, "Nfine": 400},
+  "max_tensor_dev": 0.0,
+  "max_A_dev": 0.0,
+  "max_B_dev": 0.0,
+  "max_P_dev": 0.0,
+  "max_rho_dev": 0.0,
+  "diag_poly":  {"rho1": 1.1267666094471964e24, "K": 0.04597102221191814, "cs2": 0.05964519385019763, "rsurf": 11.000000000000002, "massout": 2.000000000000063e27, "horizon": 0.2867785414269499},
+  "diag_aniso": {"rho1": 1.1267666094471964e24, "K": 0.04597102221191814, "cs2": 0.05964519385019763, "rsurf": 11.000000000000002, "massout": 2.000000000000063e27, "horizon": 0.2867785414269499, "lambda": 0, "max_Pr_over_rhoc2": 0.03508540814717505, "max_Pt_over_rhoc2": 0.03508540814717505},
+  "build_seconds": {"poly": 23.19, "aniso": 23.42},
+  "ci_test": "ignition/tests/test_families.py::test_warp_shell_aniso_lambda0_reduction"
+}

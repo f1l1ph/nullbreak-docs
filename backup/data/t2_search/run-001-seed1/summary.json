@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "reference": {
+      "family": "alcubierre",
+      "Ns": 25,
+      "domain": 20.0,
+      "v": 0.1
+    },
+    "bounds": {
+      "R": [
+        2.0,
+        7.0
+      ],
+      "sigma": [
+        0.25,
+        4.0
+      ]
+    },
+    "seed": 1,
+    "popsize": 4,
+    "sigma0": 0.25,
+    "max_evals": 20
+  },
+  "n_evals": 20,
+  "n_failed": 0,
+  "best": {
+    "n": 2,
+    "x": [
+      0.7163519073311696,
+      0.0032255609946780332
+    ],
+    "params": {
+      "R": 5.581759536655849,
+      "sigma": 0.2620958537300426
+    },
+    "score": 121.87157846013693,
+    "nec_min": -1.366175922588849e+40,
+    "wec_min": -1.366175922588849e+40,
+    "neg_energy": -3.986256183853498e+41,
+    "total_energy": -3.986256183853498e+41,
+    "status": "ok",
+    "t_wall_s": 6.07
+  },
+  "baseline": {
+    "v": 0.1,
+    "reference": {
+      "family": "lentz",
+      "Ns": 25,
+      "domain": 30.0,
+      "scale": 5.0
+    },
+    "score": 126.685099188768,
+    "nec_min": -6.346295826882243e+41,
+    "wec_min": -6.346295826882243e+41,
+    "neg_energy": -1.2024265686653543e+43,
+    "total_energy": -1.9933763647836313e+42
+  },
+  "below_baseline": true
+}

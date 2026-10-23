@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "family": "warp_shell_tov",
+    "objective": "intensity",
+    "reference": {
+      "Ns": 25,
+      "domain": 30.0,
+      "v": 0.1
+    },
+    "bounds": {
+      "Mshell_t": [
+        1e+25,
+        2e+27
+      ],
+      "R1_t": [
+        2.0,
+        7.0
+      ],
+      "Rthick_t": [
+        2.0,
+        6.0
+      ],
+      "smoothF_t": [
+        50.0,
+        1500.0
+      ]
+    },
+    "seed": 1,
+    "popsize": 4,
+    "sigma0": 0.25,
+    "max_evals": 40
+  },
+  "n_evals": 40,
+  "n_failed": 0,
+  "best": {
+    "n": 38,
+    "x": [
+      0.9798113783367894,
+      0.9824225196309238,
+      0.9821746715076765,
+      0.0015276161294752396
+    ],
+    "params": {
+      "Mshell_t": 1.959824642890211e+27,
+      "R1_t": 6.912112598154619,
+      "Rthick_t": 5.928698686030706,
+      "smoothF_t": 52.2150433877391
+    },
+    "score": 74.72557522760883,
+    "violation_score": 125.5248164381986,
+    "transport_volume": 2648.4375,
+    "nec_min": -6.106288824398564e+40,
+    "wec_min": -6.106288824398564e+40,
+    "neg_energy": -8.979698465362351e+43,
+    "total_energy": null,
+    "status": "ok",
+    "t_wall_s": 42.43
+  },
+  "baseline": null,
+  "below_baseline": null
+}
