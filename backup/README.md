@@ -9,6 +9,7 @@ Code and docs are in https://github.com/f1l1ph/Nullbreak (main @ 027b70c).
 | `data/t1_l2_prereg.json` | `data/t1_l2_prereg.json` | T1 L2 pre-registration |
 | `data/t2_search/` | `data/t2_search/` | T2 search runs (family-*, boundary, s1d, ...) |
 | `data/vc/` | `data/vc/` | VC persona reports |
+| `claude-memory/` | `~/.claude/projects/-home-filip-nullbreak/memory/` | Claude memory (standing rules, lessons; `MEMORY.md` is the index) |
 | `logs/autopilot-and-run-logs.tar.gz` | extract at repo root | autopilot + run logs |
 
 ## Restore
